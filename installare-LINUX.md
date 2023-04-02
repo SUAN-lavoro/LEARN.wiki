@@ -1,0 +1,1 @@
+download link: https://get.opensuse.org/tumbleweed/?type=desktop#download

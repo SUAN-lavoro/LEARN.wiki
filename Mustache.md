@@ -3,6 +3,8 @@ https://mustache.github.io/#demo
 
 esempio di Roy:
 
+
+```
 <table class="tableT1">
 <thead>
 {{#title}}
@@ -29,3 +31,5 @@ esempio di Roy:
 </tbody>
 
 </table>
+
+```

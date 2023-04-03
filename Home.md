@@ -1,4 +1,3 @@
-Welcome to the LEARN wiki!
-[[installare LINUX]]
+[[download LINUX]]
 
-什么是[[namespace]]？
+什么是[[namespace]]
